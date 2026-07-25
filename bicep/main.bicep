@@ -3,10 +3,10 @@
 // AZ-104 practice project | Portal-first build, IaC redeploy
 // =========================================================================
 // Deploys:
-//   1. Azure Container Registry (ACR)          -> "the pantry"
-//   2. Log Analytics Workspace                 -> "the security camera / logbook"
-//   3. Container Apps Environment              -> "the apartment building"
-//   4. Container App (external HTTPS ingress)  -> "the apartment"
+//   1. Azure Container Registry (ACR)          
+//   2. Log Analytics Workspace                
+//   3. Container Apps Environment              
+//   4. Container App (external HTTPS ingress)  
 //
 // Deploy (resource-group scope):
 //   az group create -n rg-containers-lab -l westeurope
